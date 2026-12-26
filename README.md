@@ -3,7 +3,7 @@
 Score a stream of payments, choose where to set the threshold, and see why each
 payment was flagged.
 
-**Live demo:** https://sriya19.github.io/My-Portfolio/demos/fraud/
+**Live demo:** https://sriya19.github.io/My-Portfolio/demos/fraud/ (opens when the rebuilt portfolio is published)
 
 ![The demo: a stream of scored payments, a threshold slider and a precision and recall curve](docs/screenshot.png)
 
